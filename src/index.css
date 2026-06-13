@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #1A1F36;
+  color: #E8EAF0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F1222;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3B537D;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #596A91;
+}
+
+@layer components {
+  .card {
+    @apply bg-navy-800/60 backdrop-blur-sm border border-navy-600/30 rounded-2xl;
+  }
+  .card-hover {
+    @apply card hover:border-gold-500/30 hover:shadow-lg hover:shadow-gold-500/5 transition-all duration-300;
+  }
+  .btn-primary {
+    @apply bg-gradient-to-r from-gold-500 to-gold-600 text-navy-900 font-semibold rounded-xl px-6 py-2.5 hover:from-gold-400 hover:to-gold-500 transition-all duration-300 shadow-lg shadow-gold-500/20;
+  }
+  .btn-secondary {
+    @apply bg-navy-700/60 text-navy-100 font-medium rounded-xl px-6 py-2.5 border border-navy-500/40 hover:bg-navy-600/60 hover:border-navy-400/50 transition-all duration-300;
+  }
+  .tag {
+    @apply px-3 py-1 rounded-full text-xs font-medium;
+  }
+  .tag-gold {
+    @apply tag bg-gold-500/15 text-gold-400 border border-gold-500/20;
+  }
+  .tag-purple {
+    @apply tag bg-purple-soft/15 text-purple-soft border border-purple-soft/20;
+  }
+  .tag-coral {
+    @apply tag bg-coral-soft/15 text-coral-soft border border-coral-soft/20;
+  }
+}
